@@ -1,0 +1,11 @@
+{
+  "packageName": "com.veerio.home",
+  "format": "veerio-home-aes-gcm-v1",
+  "versionCode": 63,
+  "versionName": "1.0.62",
+  "url": "https://github.com/Ruban008/musicapp-releases/releases/download/veerio-home-v1.0.62/veerio-home-1.0.62.apk.enc",
+  "minVersion": 1,
+  "changelog": "\u2022 Check for updates, download in the background, and restart to install from App Version.\n\u2022 View the Veerio Home license and third-party notices in Settings.",
+  "sha256": "30f731d2cb7e65624200974e7af9cf2c3bf226afdfb43a32604967e35d35a0bc",
+  "sizeBytes": 6090154
+}
